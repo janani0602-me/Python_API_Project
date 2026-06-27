@@ -1,0 +1,8 @@
+
+==================== WEATHER REPORT ====================
+City: london
+Date & Time: 2026-06-27 18:08:10
+Temperature: 28°C
+Humidity: 48%
+Weather: Sunny
+=======================================================

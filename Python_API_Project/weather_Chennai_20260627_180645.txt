@@ -1,0 +1,8 @@
+
+==================== WEATHER REPORT ====================
+City: Chennai
+Date & Time: 2026-06-27 18:06:45
+Temperature: 34°C
+Humidity: 63%
+Weather: Haze
+=======================================================
